@@ -1,3 +1,3 @@
 # Maidroid Wiki
 
-Maidroid　の Wiki です。
+Minetest用MOD『Maidroid』のWikiです。
